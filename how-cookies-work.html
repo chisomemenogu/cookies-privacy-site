@@ -140,7 +140,24 @@
       </tbody>
       </table>
     </div>
-
+    <!--   How a full Set-Cookie header is read -->
+    <h2>Reading a Full Set-Cookie Header</h2>
+    <p>
+      A real cookie combines a name and value with several attributes. The header below sets a
+      login cookie for one hour and limits where it can be sent.
+    </p>
+    <pre><code>Set-Cookie: session=abc123; Path=/; Max-Age=3600; Secure; HttpOnly; SameSite=Lax</code></pre>
+    <ul>
+      <li><strong>session=abc123</strong> is the name and value. The server uses the value to recognize you.</li>
+      <li><strong>Path=/</strong> means the browser sends the cookie for every page on the site.</li>
+      <li><strong>Max-Age=3600</strong> keeps the cookie for 3,600 seconds, which is one hour.</li>
+      <li><strong>Secure</strong> and <strong>HttpOnly</strong> protect the cookie during transmission and from scripts.</li>
+      <li><strong>SameSite=Lax</strong> stops most cross-site requests from carrying the cookie.</li>
+    </ul>
+    <p>
+      The <code>Domain</code> attribute controls which hosts receive the cookie. When it is omitted,
+      the cookie is limited to the exact host that set it, which is the safest default.
+    </p>
     <h2>Beyond Cookies</h2>
     <p>
       Cookies are not the only way to store data. Browsers also offer <strong>local storage</strong>,

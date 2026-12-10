@@ -158,6 +158,38 @@
       The <code>Domain</code> attribute controls which hosts receive the cookie. When it is omitted,
       the cookie is limited to the exact host that set it, which is the safest default.
     </p>
+        <!--  security risks that cookie attributes address -->
+    <h2>Cookie Security Risks</h2>
+    <p>
+      A cookie is a credential. If someone else obtains it, they can often act as the user until the
+      cookie expires. Three common risks explain why the attributes in the table above exist.
+    </p>
+    <h3>Cookie theft through scripts (cross-site scripting)</h3>
+    <p>
+      In a cross-site scripting (XSS) attack, an attacker injects a script into a page. Without
+      protection, that script can read <code>document.cookie</code> and send the value elsewhere.
+      The <code>HttpOnly</code> attribute stops scripts from reading the cookie, which limits the damage
+      even when a page has a flaw. It does not fix the flaw itself, so sites still need to validate input.
+    </p>
+    <h3>Cookie theft on unencrypted networks</h3>
+    <p>
+      On public Wi-Fi, a cookie sent over plain HTTP can be read by anyone on the same network. The
+      <code>Secure</code> attribute tells the browser to send the cookie only over HTTPS, and sites
+      should use HTTPS everywhere so cookies are never sent in the clear.
+    </p>
+    <h3>Requests sent without the user's intent (cross-site request forgery)</h3>
+    <p>
+      Browsers attach cookies to requests automatically, including requests started by another site.
+      In a cross-site request forgery (CSRF) attack, a malicious page triggers an action, such as a
+      money transfer, using the victim's logged-in cookie. <code>SameSite=Lax</code> or
+      <code>SameSite=Strict</code> blocks most of these cross-site requests. Modern browsers treat a cookie
+      with no SameSite value as <code>Lax</code> by default.
+    </p>
+    <p>
+      <strong>Sources:</strong>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie">MDN, Set-Cookie header</a>;
+      <a href="https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html">OWASP, Session Management Cheat Sheet</a>.
+    </p>
     <h2>Beyond Cookies</h2>
     <p>
       Cookies are not the only way to store data. Browsers also offer <strong>local storage</strong>,

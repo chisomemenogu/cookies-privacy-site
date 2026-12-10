@@ -7,14 +7,14 @@
   <desc id="flow-desc">A browser requests a page. The server replies with a Set-Cookie header. The browser stores the cookie and sends it back in a Cookie header on later requests.</desc>
 
   <!-- Left Browser box -->
-  <rect x="20" y="90" width="160" height="110" rx="8" fill="#1f3a5f"/>
+  <rect x="20" y="90" width="160" height="110" rx="8" fill="#245a42"/>
   <text x="100" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">Browser</text>
-  <text x="100" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#c9d3df">stores cookies</text>
+  <text x="100" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#eef6f1">stores cookies</text>
 
   <!-- Right Server box -->
-  <rect x="460" y="90" width="160" height="110" rx="8" fill="#2e6da4"/>
+  <rect x="460" y="90" width="160" height="110" rx="8" fill="#2f6b4f"/>
   <text x="540" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">Web server</text>
-  <text x="540" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#eaf2fb">sets cookies</text>
+  <text x="540" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#eef6f1">sets cookies</text>
 
   <!-- Step 1: browser to server -->
   <line x1="185" y1="112" x2="455" y2="112" stroke="#555555" stroke-width="2" marker-end="url(#arrow)"/>

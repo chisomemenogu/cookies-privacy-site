@@ -348,3 +348,18 @@ a:focus {
 }
 
 /
+
+/* Code blocks scroll sideways on phones instead of widening the page */
+pre {
+  background-color: #1e2b25;
+  color: #eef6f1;
+  padding: 0.9rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+
+pre code {
+  color: inherit;
+  background: none;
+}

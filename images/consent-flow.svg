@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="consent-title consent-desc">
+  <title id="consent-title">Consent flow for non-essential cookies</title>
+  <desc id="consent-desc">A visitor arrives, sees a consent banner, and chooses accept, reject, or manage settings. Only accepted non-essential cookies are set. Rejecting leaves only essential cookies.</desc>
+  <rect width="640" height="260" fill="#f6faf7"/>
+  <!-- Step 1: visitor arrives -->
+  <rect x="20" y="95" width="130" height="70" rx="8" fill="#245a42"/>
+  <text x="85" y="125" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">Visitor</text>
+  <text x="85" y="145" fill="#ffffff" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">arrives on site</text>
+  <!-- Arrow to banner -->
+  <line x1="150" y1="130" x2="200" y2="130" stroke="#245a42" stroke-width="2"/>
+  <polygon points="200,124 210,130 200,136" fill="#245a42"/>
+  <!-- Step 2: banner -->
+  <rect x="210" y="60" width="150" height="140" rx="8" fill="#ffffff" stroke="#a8c5b0" stroke-width="2"/>
+  <text x="285" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#245a42" text-anchor="middle">Consent banner</text>
+  <rect x="235" y="107" width="100" height="26" rx="5" fill="#245a42"/>
+  <text x="285" y="124" fill="#ffffff" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Accept all</text>
+  <rect x="235" y="141" width="100" height="26" rx="5" fill="#ffffff" stroke="#245a42" stroke-width="1.5"/>
+  <text x="285" y="158" fill="#245a42" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Reject all</text>
+  <rect x="235" y="175" width="100" height="16" rx="5" fill="none" stroke="#a8c5b0"/>
+  <text x="285" y="187" fill="#555555" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">Manage settings</text>
+  <!-- Arrows to outcomes -->
+  <line x1="360" y1="120" x2="420" y2="70" stroke="#245a42" stroke-width="2"/>
+  <polygon points="420,70 412,72 416,79" fill="#245a42"/>
+  <line x1="360" y1="150" x2="420" y2="180" stroke="#245a42" stroke-width="2"/>
+  <polygon points="420,180 412,178 416,171" fill="#245a42"/>
+  <!-- Outcome A: accept -->
+  <rect x="425" y="40" width="195" height="60" rx="8" fill="#ffffff" stroke="#245a42" stroke-width="2"/>
+  <text x="522" y="65" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Accepted</text>
+  <text x="522" y="85" font-family="Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">Analytics and ad cookies set</text>
+  <!-- Outcome B: reject -->
+  <rect x="425" y="150" width="195" height="60" rx="8" fill="#ffffff" stroke="#245a42" stroke-width="2"/>
+  <text x="522" y="175" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222" text-anchor="middle">Rejected</text>
+  <text x="522" y="195" font-family="Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">Only essential cookies set</text>
+  <text x="20" y="245" font-family="Arial, sans-serif" font-size="11" fill="#555555">Under GDPR, the default before a choice is made is no optional tracking.</text>
+</svg>
